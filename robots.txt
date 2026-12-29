@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://silvestercountdown.com/sitemap.xml
+Sitemap: https://silvestercountdown.de/sitemap.xml
